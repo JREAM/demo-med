@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: autumn;
+}
+
+:root {
+  --background: #f3f4f6; /* Light soft gray */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--background);
+}
+
+/* Custom utility for decorative icon backgrounds in stats */
+.stat-bg-icon {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: 80px;
+  height: 80px;
+  opacity: 0.05;
+  color: black;
+  pointer-events: none;
+}
